@@ -1,0 +1,322 @@
+[
+  {
+    "id": 341,
+    "fullname": "Алгоритмизация и программирование 2-курс 4-семестр 2024-2025 учебный год",
+    "category": "Диджитал Колледж",
+    "progress": 0,
+    "image": "/course-images/course-341.svg",
+    "viewurl": "https://portal.digital-college.kz/course/view.php?id=341"
+  },
+  {
+    "id": 342,
+    "fullname": "Аппаратное обеспечение компьютерной техники 2-курс 4-семестр 2024-2025 учебный год",
+    "category": "Диджитал Колледж",
+    "progress": 0,
+    "image": "/course-images/course-342.svg",
+    "viewurl": "https://portal.digital-college.kz/course/view.php?id=342"
+  },
+  {
+    "id": 1589,
+    "fullname": "Базы данных 2025-2026 год 3 курс 6 сем",
+    "category": "Диджитал Колледж",
+    "progress": 0,
+    "image": "/course-images/course-1589.svg",
+    "viewurl": "https://portal.digital-college.kz/course/view.php?id=1589"
+  },
+  {
+    "id": 78,
+    "fullname": "Биология 2-курс 3-семестр 2024-2025 учебный год",
+    "category": "Диджитал Колледж",
+    "progress": 0,
+    "image": "/course-images/course-78.svg",
+    "viewurl": "https://portal.digital-college.kz/course/view.php?id=78"
+  },
+  {
+    "id": 83,
+    "fullname": "Всемирная история 2-курс 3-семестр 2024-2025 учебный год",
+    "category": "Диджитал Колледж",
+    "progress": 0,
+    "image": "/course-images/course-83.svg",
+    "viewurl": "https://portal.digital-college.kz/course/view.php?id=83"
+  },
+  {
+    "id": 80,
+    "fullname": "География 2-курс 3-семестр 2024-2025 учебный год",
+    "category": "Диджитал Колледж",
+    "progress": 0,
+    "image": "/course-images/course-80.svg",
+    "viewurl": "https://portal.digital-college.kz/course/view.php?id=80"
+  },
+  {
+    "id": 335,
+    "fullname": "География 2-курс 4-семестр 2024-2025 учебный год",
+    "category": "Диджитал Колледж",
+    "progress": 0,
+    "image": "/course-images/course-335.svg",
+    "viewurl": "https://portal.digital-college.kz/course/view.php?id=335"
+  },
+  {
+    "id": 82,
+    "fullname": "Глобальные компетенции 2-курс 3-семестр 2024-2025 учебный год",
+    "category": "Диджитал Колледж",
+    "progress": 0,
+    "image": "/course-images/course-82.svg",
+    "viewurl": "https://portal.digital-college.kz/course/view.php?id=82"
+  },
+  {
+    "id": 340,
+    "fullname": "Графика и проектирование  2-курс 4-семестр 2024-2025 учебный год",
+    "category": "Диджитал Колледж",
+    "progress": 0,
+    "image": "/course-images/course-340.svg",
+    "viewurl": "https://portal.digital-college.kz/course/view.php?id=340"
+  },
+  {
+    "id": 1140,
+    "fullname": "Графический дизайн 3-курс 5-семестр 2025-2026 учебный год",
+    "category": "Диджитал Колледж",
+    "progress": 0,
+    "image": "/course-images/course-1140.svg",
+    "viewurl": "https://portal.digital-college.kz/course/view.php?id=1140"
+  },
+  {
+    "id": 74,
+    "fullname": "Иностранный язык 2-курс 3-семестр 2024-2025 учебный год",
+    "category": "Диджитал Колледж",
+    "progress": 0,
+    "image": "/course-images/course-74.svg",
+    "viewurl": "https://portal.digital-college.kz/course/view.php?id=74"
+  },
+  {
+    "id": 331,
+    "fullname": "Иностранный язык 2-курс 4-семестр 2024-2025 учебный год",
+    "category": "Диджитал Колледж",
+    "progress": 0,
+    "image": "/course-images/course-331.svg",
+    "viewurl": "https://portal.digital-college.kz/course/view.php?id=331"
+  },
+  {
+    "id": 75,
+    "fullname": "Информатика 2-курс 3-семестр 2024-2025 учебный год",
+    "category": "Диджитал Колледж",
+    "progress": 0,
+    "image": "/course-images/course-75.svg",
+    "viewurl": "https://portal.digital-college.kz/course/view.php?id=75"
+  },
+  {
+    "id": 332,
+    "fullname": "Информатика 2-курс 4-семестр 2024-2025 учебный год",
+    "category": "Диджитал Колледж",
+    "progress": 0,
+    "image": "/course-images/course-332.svg",
+    "viewurl": "https://portal.digital-college.kz/course/view.php?id=332"
+  },
+  {
+    "id": 73,
+    "fullname": "Казахская литература 2-курс 3-семестр 2024-2025 учебный год",
+    "category": "Диджитал Колледж",
+    "progress": 0,
+    "image": "/course-images/course-73.svg",
+    "viewurl": "https://portal.digital-college.kz/course/view.php?id=73"
+  },
+  {
+    "id": 1137,
+    "fullname": "Компьютерные сети и сетевое администрирование 3-курс 5-семестр 2025-2026 учебный год",
+    "category": "Диджитал Колледж",
+    "progress": 0,
+    "image": "/course-images/course-1137.svg",
+    "viewurl": "https://portal.digital-college.kz/course/view.php?id=1137"
+  },
+  {
+    "id": 1133,
+    "fullname": "Математическая статистика 3-курс 5-семестр 2025-2026 учебный год",
+    "category": "Диджитал Колледж",
+    "progress": 0,
+    "image": "/course-images/course-1133.svg",
+    "viewurl": "https://portal.digital-college.kz/course/view.php?id=1133"
+  },
+  {
+    "id": 1138,
+    "fullname": "Машинное обучение для обнаружения сетевых угроз 3-курс 5-семестр 2025-2026 учебный год",
+    "category": "Диджитал Колледж",
+    "progress": 0,
+    "image": "/course-images/course-1138.svg",
+    "viewurl": "https://portal.digital-college.kz/course/view.php?id=1138"
+  },
+  {
+    "id": 1623,
+    "fullname": "Методы и средства защиты информации 2025-2026 год 3 курс 6 сем",
+    "category": "Диджитал Колледж",
+    "progress": 0,
+    "image": "/course-images/course-1623.svg",
+    "viewurl": "https://portal.digital-college.kz/course/view.php?id=1623"
+  },
+  {
+    "id": 338,
+    "fullname": "Модуль политических знаний 2-курс 4-семестр 2024-2025 учебный год",
+    "category": "Диджитал Колледж",
+    "progress": 0,
+    "image": "/course-images/course-338.svg",
+    "viewurl": "https://portal.digital-college.kz/course/view.php?id=338"
+  },
+  {
+    "id": 81,
+    "fullname": "Начальная военная и технологическая подготовка 2-курс 3-семестр 2024-2025 учебный год",
+    "category": "Диджитал Колледж",
+    "progress": 0,
+    "image": "/course-images/course-81.svg",
+    "viewurl": "https://portal.digital-college.kz/course/view.php?id=81"
+  },
+  {
+    "id": 336,
+    "fullname": "Начальная военная и технологическая подготовка 2-курс 4-семестр 2024-2025 учебный год",
+    "category": "Диджитал Колледж",
+    "progress": 0,
+    "image": "/course-images/course-336.svg",
+    "viewurl": "https://portal.digital-college.kz/course/view.php?id=336"
+  },
+  {
+    "id": 337,
+    "fullname": "Основы высшей и дискретной математики 2-курс 4-семестр 2024-2025 учебный год",
+    "category": "Диджитал Колледж",
+    "progress": 0,
+    "image": "/course-images/course-337.svg",
+    "viewurl": "https://portal.digital-college.kz/course/view.php?id=337"
+  },
+  {
+    "id": 334,
+    "fullname": "Основы права 2-курс 4-семестр 2024-2025 учебный год",
+    "category": "Диджитал Колледж",
+    "progress": 0,
+    "image": "/course-images/course-334.svg",
+    "viewurl": "https://portal.digital-college.kz/course/view.php?id=334"
+  },
+  {
+    "id": 1564,
+    "fullname": "Практика по Web-программированию и Internet технологиям 2025-2026 год 3 курс 6 сем",
+    "category": "Диджитал Колледж",
+    "progress": 0,
+    "image": "/course-images/course-1564.svg",
+    "viewurl": "https://portal.digital-college.kz/course/view.php?id=1564"
+  },
+  {
+    "id": 1139,
+    "fullname": "Практика по Web-программированию и Internet технологиям 3-курс 5-семестр 2025-2026 учебный год",
+    "category": "Диджитал Колледж",
+    "progress": 0,
+    "image": "/course-images/course-1139.svg",
+    "viewurl": "https://portal.digital-college.kz/course/view.php?id=1139"
+  },
+  {
+    "id": 1644,
+    "fullname": "Программирование C# 2025-2026 год 3 курс 6 сем",
+    "category": "Диджитал Колледж",
+    "progress": 0,
+    "image": "/course-images/course-1644.svg",
+    "viewurl": "https://portal.digital-college.kz/course/view.php?id=1644"
+  },
+  {
+    "id": 85,
+    "fullname": "Программное обеспечение и операционные системы компьютерной техники 2-курс 3-семестр 2024-2025 учебный год",
+    "category": "Диджитал Колледж",
+    "progress": 0,
+    "image": "/course-images/course-85.svg",
+    "viewurl": "https://portal.digital-college.kz/course/view.php?id=85"
+  },
+  {
+    "id": 1580,
+    "fullname": "Проектирование и технология разработки программного обеспечения 2025-2026 год 3 курс 6 сем",
+    "category": "Диджитал Колледж",
+    "progress": 0,
+    "image": "/course-images/course-1580.svg",
+    "viewurl": "https://portal.digital-college.kz/course/view.php?id=1580"
+  },
+  {
+    "id": 535,
+    "fullname": "Производственная 2-курс 4-семестр 2024-2025 учебный год",
+    "category": "Диджитал Колледж",
+    "progress": 0,
+    "image": "/course-images/course-535.svg",
+    "viewurl": "https://portal.digital-college.kz/course/view.php?id=535"
+  },
+  {
+    "id": 179,
+    "fullname": "Производственная практика  2-курс 3-семестр 2024-2025 учебный год",
+    "category": "Диджитал Колледж",
+    "progress": 0,
+    "image": "/course-images/course-179.svg",
+    "viewurl": "https://portal.digital-college.kz/course/view.php?id=179"
+  },
+  {
+    "id": 1141,
+    "fullname": "Производственная практика  3-курс 5-семестр 2025-2026 учебный год",
+    "category": "Диджитал Колледж",
+    "progress": 0,
+    "image": "/course-images/course-1141.svg",
+    "viewurl": "https://portal.digital-college.kz/course/view.php?id=1141"
+  },
+  {
+    "id": 1636,
+    "fullname": "Разработка мобильных приложений 2025-2026 год 3 курс 6 сем",
+    "category": "Диджитал Колледж",
+    "progress": 0,
+    "image": "/course-images/course-1636.svg",
+    "viewurl": "https://portal.digital-college.kz/course/view.php?id=1636"
+  },
+  {
+    "id": 87,
+    "fullname": "Современная история Казахстана 2-курс 3-семестр 2024-2025 учебный год",
+    "category": "Диджитал Колледж",
+    "progress": 0,
+    "image": "/course-images/course-87.svg",
+    "viewurl": "https://portal.digital-college.kz/course/view.php?id=87"
+  },
+  {
+    "id": 84,
+    "fullname": "Физическая культура 2-курс 3-семестр 2024-2025 учебный год",
+    "category": "Диджитал Колледж",
+    "progress": 0,
+    "image": "/course-images/course-84.svg",
+    "viewurl": "https://portal.digital-college.kz/course/view.php?id=84"
+  },
+  {
+    "id": 339,
+    "fullname": "Физическая культура 2-курс 4-семестр 2024-2025 учебный год",
+    "category": "Диджитал Колледж",
+    "progress": 0,
+    "image": "/course-images/course-339.svg",
+    "viewurl": "https://portal.digital-college.kz/course/view.php?id=339"
+  },
+  {
+    "id": 1135,
+    "fullname": "Физическая культура 3-курс 5-семестр 2025-2026 учебный год",
+    "category": "Диджитал Колледж",
+    "progress": 0,
+    "image": "/course-images/course-1135.svg",
+    "viewurl": "https://portal.digital-college.kz/course/view.php?id=1135"
+  },
+  {
+    "id": 76,
+    "fullname": "Химия 2-курс 3-семестр 2024-2025 учебный год",
+    "category": "Диджитал Колледж",
+    "progress": 0,
+    "image": "/course-images/course-76.svg",
+    "viewurl": "https://portal.digital-college.kz/course/view.php?id=76"
+  },
+  {
+    "id": 333,
+    "fullname": "Химия 2-курс 4-семестр 2024-2025 учебный год",
+    "category": "Диджитал Колледж",
+    "progress": 0,
+    "image": "/course-images/course-333.svg",
+    "viewurl": "https://portal.digital-college.kz/course/view.php?id=333"
+  },
+  {
+    "id": 1132,
+    "fullname": "Численные методы 3-курс 5-семестр 2025-2026 учебный год",
+    "category": "Диджитал Колледж",
+    "progress": 0,
+    "image": "/course-images/course-1132.svg",
+    "viewurl": "https://portal.digital-college.kz/course/view.php?id=1132"
+  }
+]
